@@ -1,4 +1,15 @@
-# CTP Homebrew tap
+<div align="center">
+
+<h1>CTP for Homebrew</h1>
+
+**Install CTP on macOS and Linux with Homebrew.**
+
+[Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/homebrewctp/issues)
+
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/homebrewctp?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/homebrewctp/stargazers)
+[![License](https://img.shields.io/badge/license-MIT%20or%20Apache%202.0-2EA44F)](LICENSE-MIT)
+
+</div>
 
 Official UniqueOSS Homebrew tap for [CTP](https://github.com/uniqueopensource/CTP) (Context Transport Protocol) on macOS and Linux. This is an independent tap, not part of Homebrew Core.
 
